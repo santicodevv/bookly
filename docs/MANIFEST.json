@@ -1,0 +1,27 @@
+{
+  "project": "Bookly",
+  "compiled_at": "2026-12-02",
+  "documents": [
+    "00_LEEME.md",
+    "01_PRD_Bookly_v0.1.md",
+    "02_M01_Auth_Accounts.md",
+    "03_M02_Businesses_Branches_v0.4.md",
+    "04_M03_Employees_Permissions_v0.4.md",
+    "05_M04_Catalog_Availability_v0.1.md",
+    "06_M05_Public_Booking_Templates_v0.1.md",
+    "07_M06_Calendar_Bookings_v0.1.md",
+    "08_M07_Notifications_v0.1.md",
+    "09_M08_Payments_Monetization_v0.1.md",
+    "10_M09_Reports_Analytics_v0.1.md",
+    "11_Cross_Cutting_Decisions_v1.0.md",
+    "12_Technical_Architecture_v0.1.md",
+    "13_Roadmap_v0.1.md",
+    "14_Decision_Log_v1.0.md"
+  ],
+  "conversion_method": "pypandoc",
+  "notes": [
+    "M01-M06 consolidan decisiones recuperadas; no son exportaciones literales.",
+    "M07-M09 y decisiones transversales se consolidaron desde las especificaciones de la conversación.",
+    "Las propuestas pendientes están identificadas en los documentos."
+  ]
+}

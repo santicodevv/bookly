@@ -1,0 +1,11 @@
+# Resultados de compilación de .NET
+bin/
+obj/
+
+# Configuración local de Visual Studio
+.vs/
+
+# Variables de entorno locales
+.env
+.env.*
+!.env.example
